@@ -1,3 +1,8 @@
+# Just a simple ToDo web app I made for school
+> *DEPENDENCIES*: Just `tailwindcss` and `postcss`
+
+**REACT STUFF:**
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
